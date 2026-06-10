@@ -1,0 +1,9 @@
+
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#0f172a,#1e293b);color:#fff;display:flex;justify-content:center;align-items:center;min-height:100vh}
+.container{text-align:center}
+#board{display:grid;grid-template-columns:repeat(10,52px);gap:5px;padding:15px;background:#334155;border-radius:18px}
+.cell{width:52px;height:52px;border-radius:50%;background:#cbd5e1;cursor:pointer;transition:.2s}
+.cell:hover{transform:scale(1.05)}
+.red{background:#ef4444}
+.yellow{background:#facc15}
+button{margin-top:15px;padding:10px 18px;border:none;border-radius:10px;cursor:pointer;font-weight:bold}
